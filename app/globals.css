@@ -1,0 +1,162 @@
+:root {
+  --page-bg: #ffffff;
+  --page-fg: #111111;
+  --accent: #000000;
+  --muted: #6b6b6b;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  background: var(--page-bg);
+  color: var(--page-fg);
+  font-smooth: never;
+  -webkit-font-smoothing: none;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-height: 100vh;
+  letter-spacing: 0.015em;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container,
+main {
+  width: min(960px, 92vw);
+  margin: 0 auto;
+}
+
+main {
+  padding: 4rem 0 6rem;
+}
+
+nav {
+  border-bottom: 1px solid var(--accent);
+  margin-bottom: 4rem;
+  position: sticky;
+  top: 0;
+  background: var(--page-bg);
+  z-index: 10;
+}
+
+nav .container {
+  padding: 1.5rem 0;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+nav li {
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+section {
+  margin-bottom: 6rem;
+}
+
+section:last-of-type {
+  margin-bottom: 0;
+}
+
+.section-heading {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  margin-bottom: 1rem;
+  line-height: 1.05;
+}
+
+.section-sub {
+  font-size: 1rem;
+  color: var(--muted);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 2.5rem;
+}
+
+.grid {
+  display: grid;
+  gap: 2.5rem;
+}
+
+.grid ul {
+  list-style: square;
+  padding-left: 1.5rem;
+  margin: 1.5rem 0 0;
+}
+
+.grid li + li {
+  margin-top: 0.75rem;
+}
+
+.grid--two {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.pullquote {
+  border-left: 2px solid var(--accent);
+  padding-left: 1.5rem;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.timeline {
+  border-left: 1px solid var(--accent);
+  padding-left: 2rem;
+}
+
+.timeline-item {
+  margin-bottom: 2.5rem;
+  position: relative;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -2.4rem;
+  top: 0.4rem;
+  width: 0.6rem;
+  height: 0.6rem;
+  background: var(--accent);
+  border-radius: 50%;
+}
+
+.meta {
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+footer {
+  border-top: 1px solid var(--accent);
+  padding: 2rem 0 3rem;
+  margin-top: 4rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
